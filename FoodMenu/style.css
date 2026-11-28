@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    background-color: black;
+    color: white;
+    padding: 15px;
+}
+h1,ul,li{
+    display: inline;
+}
+ul{
+    margin-left: 65%;
+}
+
+li{
+    padding-left: 20px;
+    color: gray;
+}
+
+li:hover{
+    cursor: pointer;
+    color: white;
+}
+
+input{
+      
+        width: 60%;
+        padding: 20px;
+}
+
+.Searchbar{
+
+    text-align: center;
+    padding: 60px;
+
+}
+
+.Body{
+    text-align: center;
+    margin-top: 60px;
+}
+
+.pic{
+    width: 280px;
+    border-style: solid;
+    border-width: 4px;
+    border-color: black;
+    display: inline-block;
+    margin-left: 50px;
+}
+.pic img{
+    width: 280px;
+    height: 280px;
+    margin-bottom: 15px;
+}
+
+.Foot{
+    text-align: center;
+    margin-top: 50px;
+}
+.About , h4 {
+    margin-top: 20px;
+}
+
+.Contact{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
